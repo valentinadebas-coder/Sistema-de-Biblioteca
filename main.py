@@ -10,5 +10,4 @@ print("Resultado")
 print(f"Aluno: ", nome)
 print(f"Nota 1: ", nota1)
 print(f"Nota 2: ", nota2)
-print("Media: ", media)
-
+print(f"Media: ", media)
